@@ -1,0 +1,32 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Data & customer outputs (sensitive)
+data/*
+!data/outputs/
+data/outputs/*
+!data/outputs/.gitkeep
+*.sql.gz
+*.dump
+*.backup
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
